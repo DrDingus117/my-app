@@ -12,7 +12,7 @@ function List({ items }) {
         {items.map(item => (
           <li key={item.id}>
             <Link to={`/detail/${item.id}`}>{item.name}</Link>
-            </li>
+          </li>
         ))}
       </ul>
     </div>
